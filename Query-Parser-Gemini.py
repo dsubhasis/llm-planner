@@ -23,7 +23,7 @@ def call_gemini_api(user_prompt):
         user_prompt (str): The prompt to send to the Gemini API.
     """
     # --- Configuration ---
-    api_key = "AIzaSyBWyNSfwPpADRPkdOfrpzWuqw9lEmvEbt0"
+    api_key = ""
     api_url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-05-20:generateContent?key={api_key}"
 
     # --- Define the JSON Schema for the query plan ---
